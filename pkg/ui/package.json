@@ -413,7 +413,7 @@
       "redux": "4.1.0",
       "serialize-javascript": "3.1.0",
       "ua-parser-js": "0.7.24",
-      "url-parse": "1.5.1",
+      "url-parse": "1.5.10",
       "db-console>yargs-parser": "20.2.9",
       "nwsapi": "2.2.0",
       "@cockroachlabs/cluster-ui>yargs-parser": "13.1.2",
